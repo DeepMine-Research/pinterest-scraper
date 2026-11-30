@@ -1,0 +1,16 @@
+{
+  "repo": "pinterest-scraper",
+  "actor": "deepmine/pinterest-scraper",
+  "homepage": "https://apify.com/deepmine/pinterest-scraper",
+  "description": "Pinterest Scraper via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "topics": [
+    "pinterest-scraper",
+    "pinterest-api",
+    "pinterest-pins",
+    "visual-search",
+    "apify-actor",
+    "web-scraping",
+    "mcp-server",
+    "n8n-workflow"
+  ]
+}

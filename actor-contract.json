@@ -1,0 +1,70 @@
+{
+  "actor": "deepmine/pinterest-scraper",
+  "verifiedOnUtc": "2026-11-30",
+  "defaultBuild": "0.2.2",
+  "inputFields": [
+    "searchQueries",
+    "maxItems",
+    "includeComments"
+  ],
+  "outputFields": {
+    "id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "imageUrl": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "link": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "saves": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "pricingEffectiveSince": "2026-11-02T23:26:50.807Z",
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Pin",
+      "description": "One Pinterest pin delivered to the dataset. Duplicates and pins a restarted run delivered before are not charged.",
+      "usdPerEvent": {
+        "FREE": "0.00169",
+        "BRONZE": "0.00149",
+        "SILVER": "0.00129",
+        "GOLD": "0.00109",
+        "PLATINUM": "0.00109",
+        "DIAMOND": "0.00109"
+      }
+    }
+  ]
+}
