@@ -2,6 +2,19 @@
 
 Find public Pinterest pins and collect their titles, descriptions, and images. These examples call the hosted [Apify Actor](https://apify.com/deepmine/pinterest-scraper) and return its default dataset as JSON.
 
+<!-- price-sync: actor=deepmine/pinterest-scraper -->
+> **All-in price, checked December 15, 2026:** [Pinterest Scraper](https://apify.com/deepmine/pinterest-scraper) costs $0.095 on Free and $0.065 on Business per 1,000 pins, duplicates are free, with no start fee.
+>
+> **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
+
+Try it with your `APIFY_TOKEN` set. The run stops at $0.05:
+
+```bash
+curl -s -X POST "https://api.apify.com/v2/acts/deepmine~pinterest-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"searchQueries":["small balcony garden"],"maxItems":5,"includeComments":false}'
+```
+
 ## Quick start
 
 Set `APIFY_TOKEN` in your shell from your [Apify integrations settings](https://console.apify.com/settings/integrations). Run one command from the repository root. Each starts a separate, billable run.
@@ -93,7 +106,7 @@ Selected fields from the hosted dataset definition. Availability varies by recor
 
 ## Pricing
 
-USD per 1,000 events, checked on 2026-11-30 (UTC). Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/pinterest-scraper/pricing) before running at scale.
+USD per 1,000 events, checked on 2026-12-15 (UTC). Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/pinterest-scraper/pricing) before running at scale.
 
 | Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
