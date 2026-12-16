@@ -97,7 +97,7 @@ USD per 1,000 events, checked on 2026-11-30 (UTC). Your Apify plan determines th
 
 | Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Pin | $1.69 | $1.49 | $1.29 | $1.09 | $1.09 | $1.09 | One Pinterest pin delivered to the dataset. Duplicates and pins a restarted run delivered before are not charged. |
+| Pin | $0.095 | $0.085 | $0.075 | $0.065 | $0.065 | $0.065 | One Pinterest pin delivered to the dataset. Duplicates and pins a restarted run delivered before are not charged. |
 
 ## MCP
 
