@@ -1,10 +1,31 @@
 # Pinterest Scraper
 
-Find public Pinterest pins and collect their titles, descriptions, and images. These examples call the hosted [Apify Actor](https://apify.com/deepmine/pinterest-scraper) and return its default dataset as JSON.
+## Switch from Automation Lab in 10 seconds
+
+**From $0.065/1K pins, all-in, $0 start, no login. 24x cheaper than the most used Pinterest scraper on Apify.** Change one Actor ID, then fill in the fields below:
+
+```diff
+- run = client.actor("automation-lab/pinterest-scraper").call(run_input=run_input)
++ run = client.actor("deepmine/pinterest-scraper").call(run_input=run_input)
+```
 
 <!-- price-sync: actor=deepmine/pinterest-scraper -->
-> **All-in price, checked December 15, 2026:** [Pinterest Scraper](https://apify.com/deepmine/pinterest-scraper) costs $0.095 on Free and $0.065 on Business per 1,000 pins, duplicates are free, with no start fee.
->
+| Price per 1,000 pins | This Actor | `automation-lab/pinterest-scraper` | Cheaper |
+| --- | ---: | ---: | ---: |
+| Free | **$0.095** | $2.30 | 24x |
+| Starter | **$0.085** | $2.30 | 27x |
+| Scale | **$0.075** | $2.07 | 27x |
+| Business | **$0.065** | $1.84 | 28x |
+| Start fee | **$0** | $0.007 per run | |
+
+USD per 1,000 pins, Apify Store list prices checked December 22, 2026. The headline is the smallest gap of the four plans, rounded down. Add-ons of the other Actor are left out. You need an Apify account and token to run it.
+
+**Input mapping:** put search terms in `searchQueries`, pin, board and profile links in `startUrls`, and the limit for each input in `maxItems`. Duplicate pins are free.
+
+**Ready to import:** the [n8n workflow](n8n/workflow.json) and [MCP config](mcp/config.json) in this repo. More n8n, Make and MCP files are in [our templates](https://github.com/Preternix/apify-n8n-templates) and on [preternix.com](https://preternix.com/templates/). See also the [Actor's page](https://preternix.com/scrapers/pinterest-scraper/) there.
+
+Find public Pinterest pins and collect their titles, descriptions, and images. These examples call the hosted [Apify Actor](https://apify.com/deepmine/pinterest-scraper) and return its default dataset as JSON.
+
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
 ## Copy-paste quickstart
@@ -160,9 +181,9 @@ Selected fields from the hosted dataset definition. Availability varies by recor
 
 ## Pricing
 
-USD per 1,000 events, checked on 2026-12-15 (UTC). Your Apify plan determines the tier. Check [current pricing](https://apify.com/deepmine/pinterest-scraper/pricing) before running at scale.
+USD per 1,000 events, checked December 22, 2026. Your Apify plan sets the price. Check [current pricing](https://apify.com/deepmine/pinterest-scraper/pricing) before running at scale.
 
-| Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
+| Event | Free | Starter | Scale | Business | Platinum | Diamond | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | Pin | $0.095 | $0.085 | $0.075 | $0.065 | $0.065 | $0.065 | One Pinterest pin delivered to the dataset. Duplicates and pins a restarted run delivered before are not charged. |
 
