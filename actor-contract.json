@@ -1,7 +1,7 @@
 {
   "actor": "deepmine/pinterest-scraper",
-  "verifiedOnUtc": "2026-11-30",
-  "defaultBuild": "0.2.2",
+  "verifiedOnUtc": "2026-12-25",
+  "defaultBuild": "0.8.1",
   "inputFields": [
     "searchQueries",
     "maxItems",
@@ -51,20 +51,21 @@
       ]
     }
   },
-  "pricingEffectiveSince": "2026-11-02T23:26:50.807Z",
+  "pricingEffectiveSince": "2026-12-01T03:44:36.000Z",
   "events": [
     {
       "key": "apify-default-dataset-item",
       "name": "Pin",
       "description": "One Pinterest pin delivered to the dataset. Duplicates and pins a restarted run delivered before are not charged.",
       "usdPerEvent": {
-        "FREE": "0.00169",
-        "BRONZE": "0.00149",
-        "SILVER": "0.00129",
-        "GOLD": "0.00109",
-        "PLATINUM": "0.00109",
-        "DIAMOND": "0.00109"
+        "FREE": "0.000095",
+        "BRONZE": "0.000085",
+        "SILVER": "0.000075",
+        "GOLD": "0.000065",
+        "PLATINUM": "0.000065",
+        "DIAMOND": "0.000065"
       }
     }
-  ]
+  ],
+  "pricesCheckedOnUtc": "2026-12-25"
 }
